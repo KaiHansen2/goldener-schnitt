@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Goldener-Schnitt-Rechner</title>
+<meta name="theme-color" content="#1f3a2e">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Goldener Schnitt">
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="icon" type="image/png" href="icons/icon-192.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <header>
+    <h1 id="t-title">Goldener-Schnitt-Rechner</h1>
+    <div class="seg" role="group" aria-label="Sprache / Language">
+      <button type="button" id="lang-de" aria-pressed="true">DE</button>
+      <button type="button" id="lang-en" aria-pressed="false">EN</button>
+    </div>
+  </header>
+
+  <p class="hint" id="t-hint"></p>
+
+  <div class="unitrow">
+    <span id="t-unit">Einheit</span>
+    <div class="seg" role="group" aria-labelledby="t-unit">
+      <button type="button" id="unit-m" aria-pressed="true">Meter</button>
+      <button type="button" id="unit-cm" aria-pressed="false">Zentimeter</button>
+    </div>
+  </div>
+
+  <div class="bar" aria-hidden="true">
+    <div class="b-long" id="t-barlong">Lang</div>
+    <div class="b-short" id="t-barshort">Kurz</div>
+  </div>
+
+  <p class="err" id="err" role="alert"></p>
+
+  <div class="field f-short">
+    <label for="short" id="t-short">Kurze Strecke</label>
+    <div class="inwrap"><input id="short" type="text" inputmode="decimal" autocomplete="off" enterkeyhint="done"><span class="unit" data-unit></span></div>
+  </div>
+  <div class="field f-long">
+    <label for="long" id="t-long">Lange Strecke</label>
+    <div class="inwrap"><input id="long" type="text" inputmode="decimal" autocomplete="off" enterkeyhint="done"><span class="unit" data-unit></span></div>
+  </div>
+  <div class="field f-total">
+    <label for="total"><span id="t-total">Gesamtlänge</span><span class="sub" id="t-totalsub"></span></label>
+    <div class="inwrap"><input id="total" type="text" inputmode="decimal" autocomplete="off" enterkeyhint="done"><span class="unit" data-unit></span></div>
+  </div>
+
+  <button type="button" class="reset" id="reset"></button>
+  <p class="formula" id="t-formula"></p>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
